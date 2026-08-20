@@ -1,4 +1,4 @@
-# Sales-analysis-powerbi
+# HLK Industries Sales-analysis-powerbi
 Developed a 4-page Power BI dashboard covering Executive Overview, Sales Trends, Time series Analysis, Region wise analysis and Profit Analysis.
 
 ## Dashboard Pages
